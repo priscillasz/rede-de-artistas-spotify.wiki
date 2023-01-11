@@ -43,6 +43,7 @@ Regras de Negócio | N/A
 </body>
 </html>
 
+<!--
 ### CDU 03 - Buscar Gêneros Mais Populares
 
 <b id="docs-internal-guid-1973a75b-7fff-bb04-f965-b265946a8340" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
@@ -60,3 +61,4 @@ Pós-Condições | O Sistema exibe os gêneros e a quantidade de vezes que cada 
 Regras de Negócio | N/A
 
 </div></b>
+-->
