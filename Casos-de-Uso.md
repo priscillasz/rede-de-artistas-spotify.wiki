@@ -17,7 +17,6 @@ Fluxo Principal | 1. O Sistema exibe a página principal e solicita que o ator i
 Fluxo Alternativo | [A1] - A API não encontra opções para o nome inserido <br/> 1. O Sistema exibe uma mensagem de erro e solicita que o usuário digite o nome novamente. <br/> 2. Retorna ao passo 2 do Fluxo Principal.
 Extensões | N/A
 Pós-Condições | O Sistema envia o input do usuário para a API (CDU 2 - Criar Grafo).
-Regras de Negócio | N/A
 
 </div></b>
 
@@ -37,7 +36,6 @@ Fluxo Principal | 1. O sistema recebe o nome enviado e envia para a API. <br/> 2
 Fluxo Alternativo | N/A
 Extensões | N/A
 Pós-Condições | Busca realizada: O resultado da busca é exibido ao usuário.
-Regras de Negócio | N/A
 
 </div></b><!--EndFragment-->
 </body>
@@ -52,7 +50,7 @@ Atores | API
 Pré-condições | Usuário no sistema;
 Trigger | A API envia as informações para o sistema.
 Fluxo Principal | O sistema recebe as informações da API e exibe ao usuário as listas dos 5 Artistas com mais conexões e 5 Gêneros mais populares. [A1]
-Fluxo Alternativo | [A1] - O Sistema não recebe informações da API <br/> 1.O sistema envia um aviso ao usuário informando “Sistema não disponível, tente novamente”.<br/> 2.O usuário seleciona novamente a opção "Confirmar Nome".<br/> 3.Retornar ao CDU 2 - Criar Grafo.
+Fluxo Alternativo | [A1] - O Sistema não recebe informações da API <br/> 1. O sistema envia um aviso ao usuário informando “Sistema não disponível, tente novamente”.<br/> 2. O usuário seleciona novamente a opção "Confirmar Nome".<br/> 3. Retornar ao CDU 2 - Criar Grafo.
 Extensões | N/A
 Pós-Condições | O sistema faz a listagem dos artistas e gêneros
 
