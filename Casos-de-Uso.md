@@ -43,22 +43,17 @@ Regras de Negócio | N/A
 </body>
 </html>
 
-<!--
-### CDU 03 - Buscar Gêneros Mais Populares
-
+### CDU 3 - Listar Artistas e Gêneros
 <b id="docs-internal-guid-1973a75b-7fff-bb04-f965-b265946a8340" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
-
-Nome | Buscar Gêneros Mais Populares
+Nome | Listar artistas e gêneros
 -- | --
-Objetivo | O ator deseja ver quais os gêneros mais populares no sistema.
-Atores | Usuário, API.
-Pré-condições | N/A
-Trigger | Usuário clica no botão "Gêneros Mais Populares".
-Fluxo Principal | 1. O Sistema requisita para a API retornar os X gêneros mais populares. <br/> 2. A API recebe a requisição e retorna os X gêneros mais populares de acordos com os gêneros dos artistas. <br/> 3. O Sistema exibe os gêneros e a quantidade de vezes que cada um apareceu em uma lista. 
-Fluxo Alternativo | N/A
+Objetivo | Realizar a listagem de 5 artistas com mais conexões e 5 gêneros mais populares.
+Atores | API
+Pré-condições | Usuário no sistema;
+Trigger | A API envia as informações para o sistema.
+Fluxo Principal | O sistema recebe as informações da API e exibe ao usuário as listas dos 5 Artistas com mais conexões e 5 Gêneros mais populares. [A1]
+Fluxo Alternativo | [A1] - O Sistema não recebe informações da API <br/> 1.O sistema envia um aviso ao usuário informando “Sistema não disponível, tente novamente”.<br/> 2.O usuário seleciona novamente a opção "Confirmar Nome".<br/> 3.Retornar ao CDU 2 - Criar Grafo.
 Extensões | N/A
-Pós-Condições | O Sistema exibe os gêneros e a quantidade de vezes que cada um apareceu.
-Regras de Negócio | N/A
+Pós-Condições | O sistema faz a listagem dos artistas e gêneros
 
 </div></b>
--->
