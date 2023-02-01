@@ -1,5 +1,5 @@
 ## Diagrama de CDUs
-![Diagrama de CDUs](https://github.com/priscillasz/rede-de-artistas-spotify/blob/master/cdus/diagramaFinal.png "Diagrama de CDUs")
+![Diagrama de CDUs](https://github.com/priscillasz/rede-de-artistas-spotify/blob/master/cdus/DiagramaFinalCDU.PNG "Diagrama de CDUs")
 
 ## Descrição dos CDU
 
