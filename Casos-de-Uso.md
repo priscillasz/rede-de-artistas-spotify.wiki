@@ -43,7 +43,7 @@ Pós-Condições | Busca realizada: O resultado da busca é exibido ao usuário.
 
 ### CDU 3 - Listar Tops
 <b id="docs-internal-guid-1973a75b-7fff-bb04-f965-b265946a8340" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
-Nome | Listar artistas e gêneros
+Nome | Listar Tops
 -- | --
 Objetivo | Realizar a listagem de 5 artistas com mais conexões e 5 gêneros mais populares.
 Atores | API
